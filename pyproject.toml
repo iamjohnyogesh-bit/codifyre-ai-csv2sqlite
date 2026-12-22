@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codifyre-csv2sqlite"
+version = "0.1.0"
+description = "Load CSV files into SQLite: type inference, safe column names, indexes."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yogesh Ramasubbu" }]
+keywords = ["csv", "sqlite", "etl", "cli", "data"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Database",
+]
+dependencies = []
+
+[project.scripts]
+csv2sqlite = "csv2sqlite.cli:main"
+
+[tool.setuptools]
+packages = ["csv2sqlite"]
